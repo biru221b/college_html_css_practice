@@ -1,0 +1,19 @@
+h1{
+    color: aquamarine !important;
+    text-align: center;
+}
+*{
+    /* background-color: red; */
+    /* font-family: 'Martian Mono', monospace; */
+    font-style: oblique;
+    background-image: url("/image/taxi.jpg");
+}
+.hero h1{
+    font-weight: bold;
+}
+
+#heading{
+  
+background-color: blueviolet;
+}
+
